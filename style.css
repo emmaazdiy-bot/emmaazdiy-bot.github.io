@@ -60,3 +60,6 @@ header.pagehead{text-align:center;padding:36px 16px 4px}header.pagehead h1{font-
 .motto h3{font-family:'Great Vibes',cursive;font-weight:400;font-size:clamp(38px,5vw,54px);margin:6px 0 14px}
 .motto blockquote{font-family:'Cormorant Garamond',Georgia,serif;font-style:italic;font-size:clamp(22px,3vw,29px);line-height:1.55;margin:0 auto;max-width:660px}
 .motto .sign{letter-spacing:.18em;text-transform:uppercase;font-size:12px;color:var(--muted);margin-top:26px}
+
+.price{font-weight:600;font-size:18px;margin:6px 0;color:var(--ink)}
+.curated .price{display:block;font-size:15px}
