@@ -92,3 +92,20 @@ header.pagehead{text-align:center;padding:36px 16px 4px}header.pagehead h1{font-
 .card .cat,.tile .tag{margin:2px 0 6px}
 .card .price,.tile .price,.curated .price{margin:8px 0 12px}
 .card .btn,.tile .btn{letter-spacing:.18em}
+
+/* SHOP Amazon Storefront section 23 Dec, Julianna style, Emma content */
+.storefront-sec{max-width:1100px;margin:72px auto}
+.sf-head{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;border-bottom:1px solid var(--line);padding-bottom:18px;margin-bottom:34px}
+.sf-head h2.sec{text-align:left}
+.sf-sub{color:var(--muted);margin:6px 0 0}
+.sf-arrow{flex:0 0 auto;width:58px;height:58px;border:1px solid var(--ink);border-radius:50%;display:grid;place-items:center;font-size:26px;background:var(--ivory)}
+.sf-arrow:hover{background:var(--ink);color:#fff}
+.sf-cards{display:grid;grid-template-columns:repeat(3,1fr);gap:34px}
+.sf-card{display:block;text-align:center;background:var(--ivory);border:1px solid var(--line);padding:16px 16px 22px}
+.sf-collage{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.sf-collage img{width:100%;aspect-ratio:1;object-fit:cover;object-position:center;background:#fff;display:block}
+.sf-card b{display:block;font-family:'Cormorant Garamond',Georgia,serif;font-size:26px;font-weight:600;margin:18px 0 2px}
+.sf-card span{color:var(--muted);font-size:12px;letter-spacing:.16em;text-transform:uppercase}
+.sf-cta{text-align:center;margin:36px 0 8px}
+.sf-big{text-align:center;font-family:'Cormorant Garamond',Georgia,serif;font-size:clamp(38px,8vw,96px);letter-spacing:.08em;line-height:1;color:rgba(169,138,104,.22);white-space:nowrap;overflow:hidden;margin-top:26px;user-select:none}
+@media(max-width:800px){.sf-cards{grid-template-columns:1fr}.sf-head{align-items:center}.sf-big{white-space:normal}}
