@@ -85,3 +85,10 @@ header.pagehead{text-align:center;padding:36px 16px 4px}header.pagehead h1{font-
 .curated a{display:flex;flex-direction:column;height:100%}
 .curated b{min-height:2.7em;display:flex;align-items:center;justify-content:center}
 @media(max-width:800px){.curated{grid-template-columns:repeat(auto-fill,minmax(240px,1fr))}}
+
+/* Kitchen pattern sab categories par 23 Dec */
+.card img.pimg,.card .thumb,.tile img,.tile .thumb,.curated img,.curated .thumb{background:#fff;border:1px solid var(--line)}
+.card,.tile,.curated a{text-align:center}
+.card .cat,.tile .tag{margin:2px 0 6px}
+.card .price,.tile .price,.curated .price{margin:8px 0 12px}
+.card .btn,.tile .btn{letter-spacing:.18em}
