@@ -109,3 +109,10 @@ header.pagehead{text-align:center;padding:36px 16px 4px}header.pagehead h1{font-
 .sf-cta{text-align:center;margin:36px 0 8px}
 .sf-big{text-align:center;font-family:'Cormorant Garamond',Georgia,serif;font-size:clamp(38px,8vw,96px);letter-spacing:.08em;line-height:1;color:rgba(169,138,104,.22);white-space:nowrap;overflow:hidden;margin-top:26px;user-select:none}
 @media(max-width:800px){.sf-cards{grid-template-columns:1fr}.sf-head{align-items:center}.sf-big{white-space:normal}}
+
+/* SEO headings 24 Dec 2026 */
+.logo .site-name{font-family:'Cormorant Garamond',Georgia,serif;font-weight:500;letter-spacing:.28em;text-transform:uppercase;font-size:clamp(30px,6vw,54px);margin:0;color:inherit}
+main>h1{font-family:'Cormorant Garamond',Georgia,serif;font-weight:600;font-size:clamp(30px,4.5vw,42px);line-height:1.2;text-align:center;margin:8px 0 24px;letter-spacing:normal;text-transform:none}
+main>h1~h2{font-family:'Great Vibes',cursive;font-weight:400;font-size:clamp(38px,5vw,50px);line-height:1.15;margin:42px 0 10px;text-align:center}
+h1.script{font-size:clamp(38px,5vw,50px);text-align:center}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
