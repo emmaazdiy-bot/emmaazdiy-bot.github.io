@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://emmaazdiy-bot.github.io/sitemap.xml

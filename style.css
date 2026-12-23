@@ -63,3 +63,8 @@ header.pagehead{text-align:center;padding:36px 16px 4px}header.pagehead h1{font-
 
 .price{font-weight:600;font-size:18px;margin:6px 0;color:var(--ink)}
 .curated .price{display:block;font-size:15px}
+
+.searchbar{text-align:center;padding:28px 18px 6px}.searchbar input[type=search]{padding:13px 18px;border:1px solid var(--taupe,#c9b8a3);background:#fff;width:min(440px,86%);font:inherit}
+.searchbar select{padding:13px;border:1px solid var(--taupe,#c9b8a3);background:#fff;font:inherit;margin-left:8px}
+.searchbar .btn{cursor:pointer}.ctarow{margin:18px 0 4px}.card .desc{font-size:13px;line-height:1.45}
+.sr{position:absolute;left:-9999px}
