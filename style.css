@@ -73,3 +73,15 @@ header.pagehead{text-align:center;padding:36px 16px 4px}header.pagehead h1{font-
 .tile .thumb,.curated .thumb{width:100%;aspect-ratio:1;display:grid;place-items:center;background:#fff;font-size:52px}
 .featured .thumb{width:100%;aspect-ratio:16/10;display:grid;place-items:center;background:#fff;font-size:72px}
 .thumbs .thumb{width:52px;height:52px;display:grid;place-items:center;background:#fff;font-size:24px}
+
+/* Uniform card image size 23 Dec: har dabba aik jesa square */
+.grid{align-items:stretch}
+.card{display:flex;flex-direction:column;height:100%}
+.card img.pimg,.card .thumb,.card .emoji,.tile img,.tile .thumb,.curated img,.curated .thumb{width:100%;aspect-ratio:1/1;height:auto;flex:0 0 auto}
+.card h3{min-height:2.7em;display:flex;align-items:center;justify-content:center;margin:14px 0 3px}
+.card .desc{flex:1}
+.card .btn,.card .sub{align-self:center;margin-top:auto}
+.curated{grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:44px 34px;max-width:none}
+.curated a{display:flex;flex-direction:column;height:100%}
+.curated b{min-height:2.7em;display:flex;align-items:center;justify-content:center}
+@media(max-width:800px){.curated{grid-template-columns:repeat(auto-fill,minmax(240px,1fr))}}
