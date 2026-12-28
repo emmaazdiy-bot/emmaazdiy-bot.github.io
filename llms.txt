@@ -1,0 +1,33 @@
+# Emma AZ DIY
+
+> Emma AZ DIY curates trending Amazon finds for DIY, home, kitchen, beauty and gifts for shoppers in the USA and UK. Every product is explained first: what it is, how it is used, and who it is for. As an Amazon Associate, Emma AZ DIY earns from qualifying purchases.
+
+## Main pages
+- [Homepage](https://emmaazdiy-bot.github.io/): recent finds, best sellers and featured guides.
+- [Shop](https://emmaazdiy-bot.github.io/shop.html): all curated products by category with direct shopping links.
+- [Blog](https://emmaazdiy-bot.github.io/blog.html): product guides and gift ideas.
+- [About](https://emmaazdiy-bot.github.io/about.html): Emma's story and how the site works.
+- [Videos](https://emmaazdiy-bot.github.io/videos.html): product videos.
+
+## Shop categories
+- [DIY](https://emmaazdiy-bot.github.io/shop.html#diy)
+- [Organization](https://emmaazdiy-bot.github.io/shop.html#organization)
+- [Furniture & Home Decor](https://emmaazdiy-bot.github.io/shop.html#furniture-home-decor)
+- [Kitchen](https://emmaazdiy-bot.github.io/shop.html#kitchen)
+- [Beauty](https://emmaazdiy-bot.github.io/shop.html#beauty)
+- [Toys & Gifts](https://emmaazdiy-bot.github.io/shop.html#toys-gifts)
+- [Travel](https://emmaazdiy-bot.github.io/shop.html#travel)
+- [Fashion & Shoes](https://emmaazdiy-bot.github.io/shop.html#fashion-shoes)
+- [Home](https://emmaazdiy-bot.github.io/shop.html#home)
+- [Amazon Subscriptions & Bounties](https://emmaazdiy-bot.github.io/shop.html#amazon-subscriptions-bounties)
+
+## Guides
+- [Best Amazon Kitchen Finds](https://emmaazdiy-bot.github.io/best-amazon-kitchen-finds.html)
+- [Best Amazon Home Finds](https://emmaazdiy-bot.github.io/best-amazon-home-finds.html)
+- [Best Amazon Beauty Finds](https://emmaazdiy-bot.github.io/best-amazon-beauty-finds.html)
+- [Meal Prep Essentials: 10 Kitchen Finds](https://emmaazdiy-bot.github.io/meal-prep-essentials-10-kitchen-finds.html)
+- [Ultimate Holiday Gift Guide](https://emmaazdiy-bot.github.io/ultimate-holiday-gift-guide.html)
+
+## Storefront
+- [Emma AZ DIY on Amazon](https://www.amazon.com/shop/emmaazdiystor)
+- [Emma AZ DIY links](https://emmaazdiy.store)
