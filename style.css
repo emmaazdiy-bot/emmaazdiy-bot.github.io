@@ -115,3 +115,6 @@ main>h1{font-family:'Cormorant Garamond',Georgia,serif;font-weight:600;font-size
 main>h1~h2{font-family:'Great Vibes',cursive;font-weight:400;font-size:clamp(38px,5vw,50px);line-height:1.15;margin:42px 0 10px;text-align:center}
 h1.script{font-size:clamp(38px,5vw,50px);text-align:center}
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.btn.big{display:inline-block;padding:18px 48px;font-size:16px;letter-spacing:.14em;background:#b8860b;border:2px solid #b8860b;color:#fff;border-radius:999px;font-weight:600;box-shadow:0 6px 18px rgba(184,134,11,.35)}
+.btn.big:hover{background:#9a7009;color:#fff}
+@media(max-width:600px){.btn.big{display:block;width:calc(100% - 40px);margin:0 auto;padding:18px 20px;text-align:center}}
