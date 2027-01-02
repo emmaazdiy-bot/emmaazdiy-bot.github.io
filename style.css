@@ -118,3 +118,6 @@ h1.script{font-size:clamp(38px,5vw,50px);text-align:center}
 .btn.big{display:inline-block;padding:18px 48px;font-size:16px;letter-spacing:.14em;background:#b8860b;border:2px solid #b8860b;color:#fff;border-radius:999px;font-weight:600;box-shadow:0 6px 18px rgba(184,134,11,.35)}
 .btn.big:hover{background:#9a7009;color:#fff}
 @media(max-width:600px){.btn.big{display:block;width:calc(100% - 40px);margin:0 auto;padding:18px 20px;text-align:center}}
+
+/* professional mobile safety */
+html,body{overflow-x:hidden}img{max-width:100%}.btn{min-height:44px;display:inline-flex;align-items:center;justify-content:center}
